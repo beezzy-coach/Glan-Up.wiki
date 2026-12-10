@@ -29,7 +29,7 @@ GLAN-011 (filtres) ──▶ GLAN-017 (rayon PostGIS) ◀── GLAN-016 (carte 
 
 ### [GLAN-001] Créer une page 404 personnalisée
 
-**Labels :** `good first issue` `frontend`
+**Compétences :** `frontend`
 
 **User Story**
 > En tant que **visiteur**, je veux voir une page d'erreur claire quand je me trompe d'URL, afin de retrouver facilement mon chemin.
@@ -47,7 +47,7 @@ GLAN-011 (filtres) ──▶ GLAN-017 (rayon PostGIS) ◀── GLAN-016 (carte 
 
 ### [GLAN-002] Ajouter un pied de page (Footer)
 
-**Labels :** `good first issue` `frontend`
+**Compétences :** `frontend`
 
 **User Story**
 > En tant que **visiteur**, je veux un pied de page avec des liens utiles, afin de trouver les informations sur le projet.
@@ -64,7 +64,7 @@ GLAN-011 (filtres) ──▶ GLAN-017 (rayon PostGIS) ◀── GLAN-016 (carte 
 
 ### [GLAN-003] Formater les dates en français
 
-**Labels :** `good first issue` `frontend`
+**Compétences :** `frontend`
 
 **User Story**
 > En tant que **glaneur**, je veux lire les dates de disponibilité en français naturel, afin de comprendre en un coup d'œil quand je peux venir.
@@ -81,7 +81,7 @@ GLAN-011 (filtres) ──▶ GLAN-017 (rayon PostGIS) ◀── GLAN-016 (carte 
 
 ### [GLAN-004] Créer un badge de statut coloré
 
-**Labels :** `good first issue` `frontend`
+**Compétences :** `frontend`
 
 **User Story**
 > En tant qu'**agriculteur**, je veux voir le statut de mes surplus en couleur, afin de repérer immédiatement mes brouillons et mes collectes complètes.
@@ -98,7 +98,7 @@ GLAN-011 (filtres) ──▶ GLAN-017 (rayon PostGIS) ◀── GLAN-016 (carte 
 
 ### [GLAN-005] Enrichir les données de démo (seed)
 
-**Labels :** `good first issue` `database`
+**Compétences :** `base de données`
 
 **User Story**
 > En tant que **développeur**, je veux des données de démo variées, afin de tester l'interface dans des cas réalistes.
@@ -115,7 +115,7 @@ GLAN-011 (filtres) ──▶ GLAN-017 (rayon PostGIS) ◀── GLAN-016 (carte 
 
 ### [GLAN-006] Mettre en place les tests unitaires côté frontend
 
-**Labels :** `good first issue` `frontend` `tests`
+**Compétences :** `frontend` `tests & qualité`
 
 **User Story**
 > En tant que **développeur**, je veux pouvoir tester les fonctions utilitaires du front, afin d'éviter les régressions.
@@ -133,7 +133,7 @@ GLAN-011 (filtres) ──▶ GLAN-017 (rayon PostGIS) ◀── GLAN-016 (carte 
 
 ### [GLAN-007] API — Récupérer un surplus par son identifiant
 
-**Labels :** `good first issue` `backend`
+**Compétences :** `backend`
 
 **User Story**
 > En tant que **glaneur**, je veux consulter le détail d'un surplus, afin de décider si je m'y inscris.
@@ -153,7 +153,7 @@ GLAN-011 (filtres) ──▶ GLAN-017 (rayon PostGIS) ◀── GLAN-016 (carte 
 
 ### [GLAN-008] API — Inscription et connexion (bcrypt + JWT)
 
-**Labels :** `medium` `backend` `security`
+**Compétences :** `backend` `cybersécurité`
 **Spécifications :** F-01 à F-04, F-07
 
 **User Story**
@@ -177,7 +177,7 @@ GLAN-011 (filtres) ──▶ GLAN-017 (rayon PostGIS) ◀── GLAN-016 (carte 
 
 ### [GLAN-009] API — Signaler un surplus
 
-**Labels :** `medium` `backend`
+**Compétences :** `backend`
 **Dépend de :** GLAN-008 · **Spécifications :** F-10
 
 **User Story**
@@ -196,7 +196,7 @@ GLAN-011 (filtres) ──▶ GLAN-017 (rayon PostGIS) ◀── GLAN-016 (carte 
 
 ### [GLAN-010] Frontend — Formulaire « Signaler un surplus »
 
-**Labels :** `medium` `frontend`
+**Compétences :** `frontend`
 **Dépend de :** GLAN-009, GLAN-015 · **Spécifications :** F-10, F-15 · **Maquette :** WIREFRAMES.md §2
 
 **User Story**
@@ -217,7 +217,7 @@ GLAN-011 (filtres) ──▶ GLAN-017 (rayon PostGIS) ◀── GLAN-016 (carte 
 
 ### [GLAN-011] Filtrer les surplus par culture et par date
 
-**Labels :** `medium` `backend` `frontend`
+**Compétences :** `backend` `frontend`
 **Spécifications :** F-22
 
 **User Story**
@@ -237,7 +237,7 @@ GLAN-011 (filtres) ──▶ GLAN-017 (rayon PostGIS) ◀── GLAN-016 (carte 
 
 ### [GLAN-012] Page détail d'un surplus
 
-**Labels :** `medium` `frontend`
+**Compétences :** `frontend`
 **Dépend de :** GLAN-007 · **Spécifications :** F-24 · **Maquette :** WIREFRAMES.md §3
 
 **User Story**
@@ -256,7 +256,7 @@ GLAN-011 (filtres) ──▶ GLAN-017 (rayon PostGIS) ◀── GLAN-016 (carte 
 
 ### [GLAN-013] Paginer la liste des surplus
 
-**Labels :** `medium` `backend` `frontend`
+**Compétences :** `backend` `frontend`
 
 **User Story**
 > En tant que **glaneur**, je veux une liste paginée, afin que la page reste rapide même avec des centaines de collectes.
@@ -273,7 +273,7 @@ GLAN-011 (filtres) ──▶ GLAN-017 (rayon PostGIS) ◀── GLAN-016 (carte 
 
 ### [GLAN-014] Modifier et supprimer un surplus (contrôle propriétaire)
 
-**Labels :** `medium` `backend` `security`
+**Compétences :** `backend` `cybersécurité`
 **Dépend de :** GLAN-008 · **Spécifications :** F-11, F-12
 
 **User Story**
@@ -295,7 +295,7 @@ GLAN-011 (filtres) ──▶ GLAN-017 (rayon PostGIS) ◀── GLAN-016 (carte 
 
 ### [GLAN-015] Frontend — Connexion, session et espace agriculteur réel
 
-**Labels :** `medium` `frontend` `security`
+**Compétences :** `frontend` `cybersécurité`
 **Dépend de :** GLAN-008 · **Spécifications :** F-03, F-04, F-13
 
 **User Story**
@@ -315,7 +315,7 @@ GLAN-011 (filtres) ──▶ GLAN-017 (rayon PostGIS) ◀── GLAN-016 (carte 
 
 ### [GLAN-022] Afficher les chiffres clés sur l'accueil
 
-**Labels :** `medium` `backend` `frontend`
+**Compétences :** `backend` `frontend`
 
 **User Story**
 > En tant que **visiteur**, je veux voir l'impact de la plateforme (kilos sauvés, collectes, glaneurs), afin d'avoir envie de participer.
@@ -335,7 +335,7 @@ GLAN-011 (filtres) ──▶ GLAN-017 (rayon PostGIS) ◀── GLAN-016 (carte 
 
 ### [GLAN-016] Remplacer la carte simulée par une vraie carte (Leaflet + OpenStreetMap)
 
-**Labels :** `advanced` `frontend`
+**Compétences :** `frontend`
 **Spécifications :** F-21
 
 **User Story**
@@ -356,7 +356,7 @@ GLAN-011 (filtres) ──▶ GLAN-017 (rayon PostGIS) ◀── GLAN-016 (carte 
 
 ### [GLAN-017] Recherche par rayon avec PostGIS
 
-**Labels :** `advanced` `backend` `database`
+**Compétences :** `backend` `base de données`
 **Dépend de :** GLAN-011 · **Spécifications :** F-23
 
 **User Story**
@@ -377,7 +377,7 @@ GLAN-011 (filtres) ──▶ GLAN-017 (rayon PostGIS) ◀── GLAN-016 (carte 
 
 ### [GLAN-018] Réserver une place sur une collecte (gestion de la concurrence)
 
-**Labels :** `advanced` `backend` `frontend` `database`
+**Compétences :** `backend` `frontend` `base de données`
 **Dépend de :** GLAN-008, GLAN-012 · **Spécifications :** F-25 à F-27, R-03 à R-06
 
 **User Story**
@@ -399,7 +399,7 @@ GLAN-011 (filtres) ──▶ GLAN-017 (rayon PostGIS) ◀── GLAN-016 (carte 
 
 ### [GLAN-019] Notifications e-mail
 
-**Labels :** `advanced` `backend` `devops`
+**Compétences :** `backend` `devops`
 **Dépend de :** GLAN-018 · **Spécifications :** F-28, R-07
 
 **User Story**
@@ -417,7 +417,7 @@ GLAN-011 (filtres) ──▶ GLAN-017 (rayon PostGIS) ◀── GLAN-016 (carte 
 
 ### [GLAN-020] Intégration continue (GitHub Actions) et images de production
 
-**Labels :** `advanced` `devops`
+**Compétences :** `devops`
 
 **User Story**
 > En tant que **mainteneur**, je veux que chaque Pull Request soit vérifiée automatiquement, afin de ne jamais fusionner du code cassé.
@@ -435,7 +435,7 @@ GLAN-011 (filtres) ──▶ GLAN-017 (rayon PostGIS) ◀── GLAN-016 (carte 
 
 ### [GLAN-021] Contrôle d'accès par rôle (RBAC) et tests d'intégration
 
-**Labels :** `advanced` `backend` `security` `tests`
+**Compétences :** `backend` `cybersécurité` `tests & qualité`
 **Dépend de :** GLAN-008
 
 **User Story**
@@ -456,7 +456,7 @@ GLAN-011 (filtres) ──▶ GLAN-017 (rayon PostGIS) ◀── GLAN-016 (carte 
 ```markdown
 ### [GLAN-0XX] Titre court à l'infinitif
 
-**Labels :** `good first issue|medium|advanced` `frontend|backend|database|devops`
+**Compétences :** une ou plusieurs étiquettes de compétences (liste dans CONTRIBUTING.md) · **Niveau :** pastille 🟢 / 🟡 / 🔴 au début du titre de l'issue
 **Dépend de :** GLAN-0YY · **Spécifications :** F-xx
 
 **User Story**
