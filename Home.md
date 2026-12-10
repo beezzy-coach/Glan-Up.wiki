@@ -109,7 +109,7 @@ L'équipe échange dans **[Discussions](https://github.com/beezzy-coach/Glan-Up/
 
 ## 🤝 Contribuer
 
-Lisez [Contribuer](Contribuer), choisissez un ticket `good first issue` et lancez-vous !
+Lisez [Contribuer](Contribuer), choisissez un ticket 🟢 (débutant) et lancez-vous !
 
 ## 📄 Licence
 
