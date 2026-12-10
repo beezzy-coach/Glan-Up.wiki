@@ -190,6 +190,3 @@ stateDiagram-v2
 - Faut-il valider manuellement l'inscription d'un glaneur, ou l'accepter automatiquement ? (le cahier des charges retient l'inscription automatique)
 - Délai de conservation des surplus clos (voir [RGPD](RGPD)).
 - Règle d'anonymisation du glaneur dans la liste visible de l'agriculteur.
-
----
-_Source : [`docs/fonctionnel/specification-fonctionnelle.md`](https://github.com/beezzy-coach/Glan-Up/blob/docs-ged/docs/fonctionnel/specification-fonctionnelle.md) — la version du dépôt fait référence._
