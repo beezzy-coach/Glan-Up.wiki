@@ -50,6 +50,3 @@ Point d'entrée unique de la documentation du projet. Tout document est un fichi
 |---|---|---|---|---|
 | DOC-0xx | 0.1 | Brouillon | AAAA-MM-JJ | Nom |
 ```
-
----
-_Source : [`docs/README.md`](https://github.com/beezzy-coach/Glan-Up/blob/docs-ged/docs/README.md) — la version du dépôt fait référence._
