@@ -35,6 +35,3 @@
 - [ ] Désignation d'un contact RGPD.
 - [ ] Vérification de la durée de conservation avec le responsable de traitement.
 - [ ] Hébergement des données dans l'Union européenne.
-
----
-_Source : [`docs/conformite/rgpd.md`](https://github.com/beezzy-coach/Glan-Up/blob/docs-ged/docs/conformite/rgpd.md) — la version du dépôt fait référence._
