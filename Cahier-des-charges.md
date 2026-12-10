@@ -130,6 +130,3 @@ Un **surplus** (`Harvest`) contient :
 | **Surplus / Harvest** | Une annonce de produits disponibles au glanage sur une parcelle et une période données. |
 | **Collecte** | La session de glanage elle-même (synonyme de surplus publié, côté glaneur). |
 | **Inscription / Booking** | La réservation d'une place par un glaneur sur une collecte. |
-
----
-_Source : [`SPECIFICATIONS.md`](https://github.com/beezzy-coach/Glan-Up/blob/main/SPECIFICATIONS.md) — la version du dépôt fait référence._
