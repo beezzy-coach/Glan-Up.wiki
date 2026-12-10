@@ -5,9 +5,9 @@
 
 | Niveau | Pour qui | Tickets |
 |---|---|---|
-| 🟢 **Good First Issue** | Premiers pas dans le dépôt : une seule couche, peu de fichiers | GLAN-001 → GLAN-007 |
-| 🟡 **Medium** | Une fonctionnalité complète, souvent front + back | GLAN-008 → GLAN-015, GLAN-022 |
-| 🔴 **Advanced** | Architecture, concurrence, intégrations, DevOps | GLAN-016 → GLAN-021 |
+| 🟢 **Débutant** | Premiers pas dans le dépôt : une seule couche, peu de fichiers | GLAN-001 → GLAN-007 |
+| 🟡 **Intermédiaire** | Une fonctionnalité complète, souvent front + back | GLAN-008 → GLAN-015, GLAN-022 |
+| 🔴 **Avancé** | Architecture, concurrence, intégrations, DevOps | GLAN-016 → GLAN-021 |
 
 **Ordre conseillé :** GLAN-007 → GLAN-008 → GLAN-009 → GLAN-010 → GLAN-012 → GLAN-018. Le reste peut se faire en parallèle.
 
@@ -25,7 +25,7 @@ GLAN-011 (filtres) ──▶ GLAN-017 (rayon PostGIS) ◀── GLAN-016 (carte 
 
 ---
 
-## 🟢 Good First Issues
+## 🟢 Débutant
 
 ### [GLAN-001] Créer une page 404 personnalisée
 
@@ -149,7 +149,7 @@ GLAN-011 (filtres) ──▶ GLAN-017 (rayon PostGIS) ◀── GLAN-016 (carte 
 
 ---
 
-## 🟡 Medium
+## 🟡 Intermédiaire
 
 ### [GLAN-008] API — Inscription et connexion (bcrypt + JWT)
 
@@ -331,7 +331,7 @@ GLAN-011 (filtres) ──▶ GLAN-017 (rayon PostGIS) ◀── GLAN-016 (carte 
 
 ---
 
-## 🔴 Advanced
+## 🔴 Avancé
 
 ### [GLAN-016] Remplacer la carte simulée par une vraie carte (Leaflet + OpenStreetMap)
 
