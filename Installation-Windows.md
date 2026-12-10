@@ -55,6 +55,3 @@ cd frontend && npm install && npm run dev
 ```
 
 Ne partagez jamais l'adresse de connexion à la base (elle contient le mot de passe) et ne committez jamais le fichier `.env`.
-
----
-_Source : [`docs/guides/installation-windows.md`](https://github.com/beezzy-coach/Glan-Up/blob/docs-ged/docs/guides/installation-windows.md) — la version du dépôt fait référence._
