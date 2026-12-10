@@ -44,6 +44,3 @@ Commandes : `cd backend && npm test`, `npm run typecheck`, `cd frontend && npm r
 
 ## 4. Suivi de la recette
 Chaque cas passe de `À tester` à `OK` ou `KO`. Un cas `KO` donne lieu à une issue étiquetée `bug` qui cite l'identifiant (`T-xx`).
-
----
-_Source : [`docs/qualite/plan-de-tests.md`](https://github.com/beezzy-coach/Glan-Up/blob/docs-ged/docs/qualite/plan-de-tests.md) — la version du dépôt fait référence._
