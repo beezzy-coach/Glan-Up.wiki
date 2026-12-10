@@ -38,6 +38,3 @@ Ce parcours est conçu pour un développeur qui découvre la stack (TypeScript, 
 | 🟢 | Git/GitHub, composants React, routes Express, tests simples |
 | 🟡 | Authentification, validation zod, API complète, formulaires, état côté client |
 | 🔴 | Concurrence et transactions, PostGIS, cartographie, CI/CD, sécurité |
-
----
-_Source : [`docs/guides/onboarding-developpeur.md`](https://github.com/beezzy-coach/Glan-Up/blob/docs-ged/docs/guides/onboarding-developpeur.md) — la version du dépôt fait référence._
