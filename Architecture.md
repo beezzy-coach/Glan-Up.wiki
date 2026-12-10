@@ -221,6 +221,3 @@ Toutes les variables sont listées dans [`.env.example`](https://github.com/beez
 - Notifications e-mail (nouvelle collecte proche, rappel la veille) — GLAN-019
 - CI/CD et images Docker de production — GLAN-020
 - Plus tard : application mobile (PWA), photos des parcelles (stockage S3), modération admin.
-
----
-_Source : [`ARCHITECTURE.md`](https://github.com/beezzy-coach/Glan-Up/blob/main/ARCHITECTURE.md) — la version du dépôt fait référence._
