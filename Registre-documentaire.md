@@ -1,6 +1,6 @@
 # 📚 Documentation Glan'Up (GED)
 
-Point d'entrée unique de la documentation du projet. Tout document est un fichier Markdown versionné dans Git : l'historique, la relecture (Pull Request) et la traçabilité sont donc assurés par GitHub.
+Point d'entrée unique de la documentation du projet. Toute la documentation vit dans ce wiki : chaque membre de l'équipe la met à jour directement, et l'historique de chaque page garde la trace de qui a modifié quoi.
 
 ## Registre des documents
 
@@ -32,12 +32,12 @@ Point d'entrée unique de la documentation du projet. Tout document est un fichi
 
 ## Règles de gestion documentaire
 
-1. **Un document = un fichier** dans `docs/` (sauf les documents historiques à la racine, listés ci-dessus).
+1. **Un document = une page du wiki**, ajoutée au menu latéral (`_Sidebar`) et à ce registre.
 2. **En-tête obligatoire** : référence, version, statut, date, propriétaire.
 3. **Statuts** : `Brouillon` → `En relecture` → `Validé` → `Obsolète`.
-4. **Versionnage** : numéro `majeur.mineur` dans l'en-tête, historique complet dans Git. Un changement de règle métier incrémente la version majeure.
-5. **Modification par Pull Request**, relue par le propriétaire du document. Aucune modification directe sur `main`.
-6. **Nommage** : minuscules, tirets, sans accent (`guide-agriculteur.md`).
+4. **Versionnage** : numéro `majeur.mineur` dans l'en-tête, historique complet dans l'historique de la page. Un changement de règle métier incrémente la version majeure.
+5. **Modification directe dans le wiki**, avec un message de modification qui dit ce qui change et cite le ticket s'il y en a un. Le propriétaire du document est prévenu dans Discussions pour tout changement de règle métier.
+6. **Nommage** : titre court et explicite (`Guide agriculteur`) ; vérifier qu'aucune page ne traite déjà du sujet.
 7. **Référencement croisé** : une exigence est toujours citée par son identifiant (`F-xx`, `R-xx`, `UC-xx`, `GLAN-0xx`).
 8. **Revue trimestrielle** : le propriétaire passe son document en revue et met à jour la colonne « Version » de ce registre.
 
