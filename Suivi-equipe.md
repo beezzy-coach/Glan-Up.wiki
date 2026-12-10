@@ -7,17 +7,21 @@
 Objectif : piloter l'avancement et la montée en compétences des développeurs **sans leur imposer de saisie de temps**.
 
 ## 1. Outils
-- **Issues** : un ticket = une issue (`GLAN-0xx`), avec niveau, type et estimation en jours (étiquettes).
+- **Issues** : un ticket = une issue (`GLAN-0xx`), avec une pastille de niveau au début du titre (🟢 débutant, 🟡 intermédiaire, 🔴 avancé) et des étiquettes de compétences.
 - **GitHub Projects (vue Board)** : colonnes `Backlog` → `À faire` → `En cours` → `En revue` → `Terminé`.
 - **Pull Requests** : une par ticket, relue par un référent avant fusion.
 
 ## 2. Étiquettes
 
+Les étiquettes décrivent **uniquement les compétences** mobilisées par un ticket ; le niveau est porté par la pastille du titre.
+
 | Famille | Étiquettes |
 |---|---|
-| Niveau | `niveau: débutant`, `niveau: intermédiaire`, `niveau: avancé`, `good first issue` |
-| Type | `frontend`, `backend`, `base de données`, `tests`, `devops`, `documentation`, `sécurité` |
-| Estimation | `estimation: 1j` … `estimation: 5j` |
+| Développement | `frontend`, `backend`, `mobile`, `base de données`, `api & intégration` |
+| Data et IA | `data`, `ia` |
+| Infrastructure | `devops`, `cloud`, `cybersécurité` |
+| Qualité et conception | `tests & qualité`, `ux/ui`, `architecture` |
+| Fonctionnel et pilotage | `analyse fonctionnelle`, `gestion de projet`, `documentation` |
 
 ## 3. Cycle de vie d'un ticket
 1. **Backlog** : prêt, avec critères d'acceptation.
@@ -31,22 +35,22 @@ Tous sont déduits de ce que GitHub enregistre déjà.
 
 | Indicateur | Source | Lecture |
 |---|---|---|
-| Durée de réalisation d'un ticket | date d'assignation → fermeture de l'issue | à comparer à l'estimation |
+| Durée de réalisation d'un ticket | date d'assignation → fermeture de l'issue | à comparer entre tickets de même niveau |
 | Jours d'activité par développeur | commits poussés | un ticket assigné sans commit signale un blocage |
 | Délai de revue | ouverture de la PR → première revue | goulot d'étranglement éventuel |
 | Délai de fusion | ouverture → fusion de la PR | fluidité du flux |
 | Retours de revue par PR | commentaires et demandes de modification | progression sur la qualité du code |
-| Tickets par niveau terminés | étiquettes | montée en compétences |
+| Tickets terminés par niveau et par compétence | pastilles des titres et étiquettes | montée en compétences |
 
 **Limites** : ce sont des mesures d'activité, pas des heures travaillées. Les interpréter en équipe, sans en faire un outil de contrôle individuel.
 
 ## 5. Rituels proposés
 - **Point hebdomadaire (15 min)** : tickets terminés, bloqués, à prendre.
 - **Revue de code** : sous 2 jours ouvrés.
-- **Rétrospective mensuelle** : ce qui a aidé à progresser, ajustement des estimations.
+- **Rétrospective mensuelle** : ce qui a aidé à progresser, ajustement du découpage des tickets.
 
 ## 6. Mise en place d'un tableau de bord
-Dans GitHub Projects : vue Table groupée par *Assignees*, champs `Status`, `Labels`, `Estimation`. L'onglet **Insights** du projet fournit les courbes d'avancement. Un rapport hebdomadaire automatique (GitHub Action) peut être ajouté si besoin.
+Dans GitHub Projects : vue Table groupée par *Assignees*, champs `Status` et `Labels` (compétences). L'onglet **Insights** du projet fournit les courbes d'avancement. Un rapport hebdomadaire automatique (GitHub Action) peut être ajouté si besoin.
 
 ## 7. Protection de la branche `main`
 Réglages du dépôt → Branches → règle sur `main` : Pull Request obligatoire, 1 approbation minimum, vérifications automatiques (après GLAN-020) réussies avant fusion.
