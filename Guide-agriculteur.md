@@ -44,6 +44,3 @@ Ouvrez le surplus puis choisissez l'action. Vous ne pouvez agir que sur vos prop
 - Un surplus disparaît automatiquement de la recherche une fois sa date de fin dépassée.
 - Vous pouvez supprimer votre compte à tout moment : vos surplus sont alors supprimés.
 - Une question ? Contactez l'équipe via la page **Contact**.
-
----
-_Source : [`docs/guides/guide-agriculteur.md`](https://github.com/beezzy-coach/Glan-Up/blob/docs-ged/docs/guides/guide-agriculteur.md) — la version du dépôt fait référence._
