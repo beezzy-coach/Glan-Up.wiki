@@ -50,6 +50,3 @@ Dans GitHub Projects : vue Table groupée par *Assignees*, champs `Status`, `Lab
 
 ## 7. Protection de la branche `main`
 Réglages du dépôt → Branches → règle sur `main` : Pull Request obligatoire, 1 approbation minimum, vérifications automatiques (après GLAN-020) réussies avant fusion.
-
----
-_Source : [`docs/pilotage/suivi-equipe.md`](https://github.com/beezzy-coach/Glan-Up/blob/docs-ged/docs/pilotage/suivi-equipe.md) — la version du dépôt fait référence._
