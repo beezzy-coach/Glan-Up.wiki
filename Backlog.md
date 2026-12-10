@@ -469,6 +469,3 @@ GLAN-011 (filtres) ──▶ GLAN-017 (rayon PostGIS) ◀── GLAN-016 (carte 
 **Fichiers concernés :** ...
 **💡 Indices :** ...
 ```
-
----
-_Source : [`BACKLOG.md`](https://github.com/beezzy-coach/Glan-Up/blob/main/BACKLOG.md) — la version du dépôt fait référence._
