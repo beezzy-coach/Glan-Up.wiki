@@ -13,7 +13,7 @@ Ce parcours est conçu pour un développeur qui découvre la stack (TypeScript, 
 - [ ] Lancer `cd backend && npm test`.
 
 ## Jour 2 : un premier ticket
-- [ ] Choisir un ticket 🟢 (étiquette `good first issue`) dans les [issues](https://github.com/beezzy-coach/glan-up/issues) et se l'assigner.
+- [ ] Choisir un ticket 🟢 (pastille au début du titre) dans les [issues](https://github.com/beezzy-coach/glan-up/issues) et se l'assigner.
 - [ ] Créer sa branche : `git checkout -b glan-001-page-404`.
 - [ ] Coder, tester, respecter la checklist de [CONTRIBUTING](Contribuer).
 - [ ] Ouvrir une Pull Request et demander une revue.
