@@ -33,6 +33,3 @@ Vous pouvez annuler votre inscription jusqu'au début de la collecte. Libérez l
 
 ## 5. Associations et groupes
 Si vous venez à plusieurs (épicerie solidaire, association), chaque personne s'inscrit séparément. Prévenez l'agriculteur par téléphone pour les gros volumes.
-
----
-_Source : [`docs/guides/guide-glaneur.md`](https://github.com/beezzy-coach/Glan-Up/blob/docs-ged/docs/guides/guide-glaneur.md) — la version du dépôt fait référence._
