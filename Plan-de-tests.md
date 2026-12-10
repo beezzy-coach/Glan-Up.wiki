@@ -43,4 +43,4 @@ Commandes : `cd backend && npm test`, `npm run typecheck`, `cd frontend && npm r
 | T-17 | Sécurité | Réponse de l'API sur un utilisateur | Aucun `passwordHash` renvoyé |
 
 ## 4. Suivi de la recette
-Chaque cas passe de `À tester` à `OK` ou `KO`. Un cas `KO` donne lieu à une issue étiquetée `bug` qui cite l'identifiant (`T-xx`).
+Chaque cas passe de `À tester` à `OK` ou `KO`. Un cas `KO` donne lieu à une issue dont le titre commence par `[bug]` et qui cite l'identifiant (`T-xx`).
