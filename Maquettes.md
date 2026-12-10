@@ -310,6 +310,3 @@ Au survol d'une carte de la liste, le pin correspondant est mis en évidence ; a
 ```
 
 Arbre : `<LoginPage>` ✅ (composant client, soumission → GLAN-015).
-
----
-_Source : [`WIREFRAMES.md`](https://github.com/beezzy-coach/Glan-Up/blob/main/WIREFRAMES.md) — la version du dépôt fait référence._
