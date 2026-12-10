@@ -35,7 +35,7 @@ Point d'entrée unique de la documentation du projet. Toute la documentation vit
 1. **Un document = une page du wiki**, ajoutée au menu latéral (`_Sidebar`) et à ce registre.
 2. **En-tête obligatoire** : référence, version, statut, date, propriétaire.
 3. **Statuts** : `Brouillon` → `En relecture` → `Validé` → `Obsolète`.
-4. **Versionnage** : numéro `majeur.mineur` dans l'en-tête, historique complet dans l'historique de la page. Un changement de règle métier incrémente la version majeure.
+4. **Versionnage** : numéro `majeur.mineur` dans l'en-tête, historique complet conservé par le wiki (onglet des révisions de la page). Un changement de règle métier incrémente la version majeure.
 5. **Modification directe dans le wiki**, avec un message de modification qui dit ce qui change et cite le ticket s'il y en a un. Le propriétaire du document est prévenu dans Discussions pour tout changement de règle métier.
 6. **Nommage** : titre court et explicite (`Guide agriculteur`) ; vérifier qu'aucune page ne traite déjà du sujet.
 7. **Référencement croisé** : une exigence est toujours citée par son identifiant (`F-xx`, `R-xx`, `UC-xx`, `GLAN-0xx`).
