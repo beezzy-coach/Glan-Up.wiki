@@ -39,6 +39,3 @@ Une décision technique ou fonctionnelle structurante est consignée ici. Format
 - **Décision** :
 - **Conséquences** :
 ```
-
----
-_Source : [`docs/decisions/journal-des-decisions.md`](https://github.com/beezzy-coach/Glan-Up/blob/docs-ged/docs/decisions/journal-des-decisions.md) — la version du dépôt fait référence._
